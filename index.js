@@ -12,10 +12,10 @@ try { os.setPriority(process.pid, -20); } catch {}
 const CONFIG = {
   token:    'BURAYA_SELF_TOKEN',
   guildId:  'BURAYA_GUILD_ID', 
-  poolSize: '3',                  // burayı spray den 1 fazla yap
-  spray:    '1',                  
-  h2Pool:   '2',                  // aynı şekilde burayıda h2sprayden +1
-  h2Spray:  '1',                
+  poolSize: '12',                  // burayı spray den 1 fazla yap
+  spray:    '11',                  
+  h2Pool:   '12',                  // aynı şekilde burayıda h2sprayden +1
+  h2Spray:  '11',                
 };
 
 
